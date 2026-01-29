@@ -1,0 +1,67 @@
+{
+  "dataset": "yearpredictionmsd",
+  "meta_dataset": {
+    "source": "openml",
+    "data_id": 44027,
+    "name": "YearPredictionMSD"
+  },
+  "dataset_n_total": 515345,
+  "d_full": 90,
+  "scenario": {
+    "n_total": 515345,
+    "test_frac": 0.1,
+    "n_train": 463811,
+    "n_test": 51534,
+    "seed_split": 0
+  },
+  "nystrom": {
+    "N": 4500,
+    "anchors": "first",
+    "kmeans_iters": 8
+  },
+  "train": {
+    "epochs": 50,
+    "batch_rest": 256,
+    "lr": 0.001,
+    "lr_eps": 0.001,
+    "prior_on": 1,
+    "last_loss": 285802688.0
+  },
+  "preprocess": {
+    "x_minmax": true,
+    "x_center": true,
+    "y_zscore": true,
+    "y_mean_train": 1998.4007568359375,
+    "y_std_train": 10.936429023742676,
+    "x_min": null,
+    "x_denom": null
+  },
+  "sigma_eps": {
+    "init": "default",
+    "init_value_z": 0.02,
+    "dp_z": 0.021011579781770706,
+    "dp_original": 0.22979165096004195,
+    "var_z": 0.0004414864849257155,
+    "var_original": 0.05280420285094175
+  },
+  "times": {
+    "train_s": 130.41910458402708,
+    "pred_s": 9.396392707945779,
+    "total_s": 139.81549729197286
+  },
+  "metrics": {
+    "MAE": 7.777511119842529,
+    "MSE": 101.15248107910156,
+    "RMSE": 10.057458877563477,
+    "MESE": 101.23745727539062,
+    "SDESE": 184.56381225585938
+  },
+  "params_map": {
+    "sigma_b": 1.0015054941177368,
+    "sigma_v": 1.0172386169433594,
+    "sigma_u": 1.0287256240844727,
+    "sigma_a": 0.9877679944038391,
+    "alpha": 0.4898615777492523,
+    "w": 0.5030091404914856
+  }
+}

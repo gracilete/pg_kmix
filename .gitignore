@@ -1,0 +1,24 @@
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore system files
+.DS_Store
+
+# Ignore large simulation data (se quiser manter local, mas não subir)
+data/simulados/
+
+# Remove o cache do Python (__pycache__)
+git rm -r --cached __pycache__
+
+# Remove todos os arquivos da pasta de dados simulados
+git rm -r --cached data/simulados
+
+# dados grandes
+data/
+
+# lixo comum
+__pycache__/
+*.pyc
+.DS_Store
+

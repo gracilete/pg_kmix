@@ -1,0 +1,67 @@
+{
+  "dataset": "superconduct",
+  "meta_dataset": {
+    "source": "openml",
+    "data_id": 44148,
+    "name": "superconduct"
+  },
+  "dataset_n_total": 21263,
+  "d_full": 79,
+  "scenario": {
+    "n_total": 21263,
+    "test_frac": 0.1,
+    "n_train": 19137,
+    "n_test": 2126,
+    "seed_split": 0
+  },
+  "nystrom": {
+    "N": 500,
+    "anchors": "kmeans",
+    "kmeans_iters": 8
+  },
+  "train": {
+    "epochs": 50,
+    "batch_rest": 256,
+    "lr": 0.001,
+    "lr_eps": 0.001,
+    "prior_on": 1,
+    "last_loss": 1402495.625
+  },
+  "preprocess": {
+    "x_minmax": true,
+    "x_center": true,
+    "y_zscore": true,
+    "y_mean_train": 34.339263916015625,
+    "y_std_train": 34.23112869262695,
+    "x_min": null,
+    "x_denom": null
+  },
+  "sigma_eps": {
+    "init": "default",
+    "init_value_z": 0.02,
+    "dp_z": 0.021017050370573997,
+    "dp_original": 0.7194373559745415,
+    "var_z": 0.0004417164062792446,
+    "var_original": 0.5175901091716392
+  },
+  "times": {
+    "train_s": 1.4848264590837061,
+    "pred_s": 0.03638870792929083,
+    "total_s": 1.521215167012997
+  },
+  "metrics": {
+    "MAE": 11.99596881866455,
+    "MSE": 340.9114074707031,
+    "RMSE": 18.463787078857422,
+    "MESE": 347.0346984863281,
+    "SDESE": 808.1864624023438
+  },
+  "params_map": {
+    "sigma_b": 0.9986116886138916,
+    "sigma_v": 1.0312848091125488,
+    "sigma_u": 1.0311799049377441,
+    "sigma_a": 0.9694117903709412,
+    "alpha": 0.4877481162548065,
+    "w": 0.5122678875923157
+  }
+}

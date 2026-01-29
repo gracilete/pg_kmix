@@ -1,0 +1,90 @@
+{
+  "data_pt": "./dados_simulados/C5_VECCH_withNUG_Ctr_uniform_n50000_d20_N0500_k500_sx111_sy1.pt",
+  "meta": {
+    "sim_method": "vecchia",
+    "use_nugget": true,
+    "sigma_eps": 0.2920073597437764,
+    "nugget_frac": 0.04,
+    "auto_sigma_eps": true,
+    "n_total": 50000,
+    "dim": 20,
+    "seed_x": 111,
+    "seed_y": 1,
+    "n_init": 500,
+    "k_neigh": 500,
+    "jitter_num": 1e-08,
+    "x_prep_time_s": 0.024773836135864258,
+    "sim_time_s": 182.5165090560913,
+    "total_time_s": 182.54128289222717,
+    "device": "cpu",
+    "dtype": "float32",
+    "x_source": "",
+    "x_design": "uniform",
+    "stratified_eps": 0.05,
+    "center_x": true
+  },
+  "n_total": 50000,
+  "d": 20,
+  "n_train": 45000,
+  "n_test": 5000,
+  "N": 500,
+  "anchors": "kmeans",
+  "center_x_arg": 1,
+  "center_x_meta": true,
+  "did_center_now": false,
+  "sigma_eps_mode": "train",
+  "sigma_eps_init": "sim_rule",
+  "nugget_frac": 0.04,
+  "lr": 0.001,
+  "lr_eps": 0.001,
+  "sigma_eps": 0.28647947311401367,
+  "sigma_eps_status": "treinado",
+  "times": {
+    "train_s": 2.275259208981879,
+    "pred_s": 0.13319816696457565,
+    "total_s": 2.4084573759464547
+  },
+  "metrics": {
+    "MAE": 0.2671608030796051,
+    "MSE": 0.11167990416288376,
+    "RMSE": 0.3341854214668274,
+    "MESE": 0.23101188242435455,
+    "SDESE": 0.15914872288703918
+  },
+  "metrics_rel": {
+    "MAE_Rel": 0.10839857161045074,
+    "RMSE_Rel": 0.1651189774274826,
+    "MESE_Rel": 0.05012888461351395,
+    "SDESE_Rel": 0.20872671902179718
+  },
+  "metrics_z": {
+    "MAE": 0.3309515118598938,
+    "MSE": 0.17137928307056427,
+    "RMSE": 0.41397979855537415,
+    "MESE": 0.3545011281967163,
+    "SDESE": 0.24422293901443481
+  },
+  "params_map": {
+    "sigma_b": 1.0251004695892334,
+    "sigma_v": 0.9693360924720764,
+    "sigma_u": 0.9691290259361267,
+    "sigma_a": 1.0013319253921509,
+    "alpha": 0.5115676522254944,
+    "w": 0.4895825982093811
+  },
+  "true_params": {
+    "sigma_b": 1.0,
+    "sigma_b2": 1.0,
+    "sigma_v": 1.0,
+    "sigma_v2": 1.0,
+    "sigma_u": 1.0,
+    "sigma_u2": 1.0,
+    "sigma_a": 1.0,
+    "sigma_a2": 1.0,
+    "alpha": 0.5,
+    "w": 0.5,
+    "raw_alpha": 0.0,
+    "raw_weight": 0.0,
+    "sigma_eps": 0.2920073597437764
+  }
+}
